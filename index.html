@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insurance — Safeguarding Your Valuables</title>
+  <meta name="description" content="Discover a range of insurance solutions — health, car, bike, home, life & business insurance. Securing your peace of mind, today and tomorrow." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="6" r="4" fill="%23131a10"/><circle cx="16" cy="26" r="4" fill="%23131a10"/><circle cx="6" cy="16" r="4" fill="%23131a10"/><circle cx="26" cy="16" r="4" fill="%23131a10"/><circle cx="9" cy="9" r="4" fill="%23131a10"/><circle cx="23" cy="9" r="4" fill="%23131a10"/><circle cx="9" cy="23" r="4" fill="%23131a10"/><circle cx="23" cy="23" r="4" fill="%23131a10"/></svg>' />
+</head>
+<body>
+
+  <!-- ============ TOP BRAND BAR (on dark frame) ============ -->
+  <div class="frame-brand">
+    <span class="logo logo--light">
+      <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true">
+        <g fill="currentColor">
+          <ellipse cx="16" cy="5.5" rx="3.4" ry="5" />
+          <ellipse cx="16" cy="26.5" rx="3.4" ry="5" />
+          <ellipse cx="5.5" cy="16" rx="5" ry="3.4" />
+          <ellipse cx="26.5" cy="16" rx="5" ry="3.4" />
+          <ellipse cx="8.6" cy="8.6" rx="3.4" ry="5" transform="rotate(-45 8.6 8.6)" />
+          <ellipse cx="23.4" cy="8.6" rx="3.4" ry="5" transform="rotate(45 23.4 8.6)" />
+          <ellipse cx="8.6" cy="23.4" rx="3.4" ry="5" transform="rotate(45 8.6 23.4)" />
+          <ellipse cx="23.4" cy="23.4" rx="3.4" ry="5" transform="rotate(-45 23.4 23.4)" />
+        </g>
+      </svg>
+      insurance
+    </span>
+  </div>
+
+  <!-- ============ WHITE ROUNDED PAGE CARD ============ -->
+  <div class="page-card">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <video class="hero__media" autoplay muted loop playsinline preload="metadata"
+             poster="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?q=80&w=1920&auto=format&fit=crop"
+             src="https://videos.pexels.com/video-files/5894841/5894841-hd_1920_1080_30fps.mp4"
+             aria-label="A mom playing with her baby"></video>
+      <div class="hero__overlay"></div>
+
+      <!-- Nav inside hero -->
+      <header class="nav">
+        <a class="logo logo--light nav__logo" href="#home">
+          <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true">
+            <g fill="currentColor">
+              <ellipse cx="16" cy="5.5" rx="3.4" ry="5" />
+              <ellipse cx="16" cy="26.5" rx="3.4" ry="5" />
+              <ellipse cx="5.5" cy="16" rx="5" ry="3.4" />
+              <ellipse cx="26.5" cy="16" rx="5" ry="3.4" />
+              <ellipse cx="8.6" cy="8.6" rx="3.4" ry="5" transform="rotate(-45 8.6 8.6)" />
+              <ellipse cx="23.4" cy="8.6" rx="3.4" ry="5" transform="rotate(45 23.4 8.6)" />
+              <ellipse cx="8.6" cy="23.4" rx="3.4" ry="5" transform="rotate(45 8.6 23.4)" />
+              <ellipse cx="23.4" cy="23.4" rx="3.4" ry="5" transform="rotate(-45 23.4 23.4)" />
+            </g>
+          </svg>
+          insurance
+        </a>
+
+        <nav class="nav__links" id="navLinks">
+          <a href="#home">Home</a>
+
+          <div class="nav__item">
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-haspopup="true">
+              Insurance Services
+              <svg class="nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nav__sub">
+              <a href="#services" data-tab="health">Health Insurance</a>
+              <a href="#services" data-tab="life">Life Insurance</a>
+              <a href="#services" data-tab="car">Car Insurance</a>
+              <a href="#services" data-tab="bike">Bike Insurance</a>
+              <a href="#services" data-tab="home">Home Insurance</a>
+              <a href="#services" data-tab="business">Business Insurance</a>
+            </div>
+          </div>
+
+          <div class="nav__item">
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-haspopup="true">
+              Company
+              <svg class="nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nav__sub">
+              <a href="#about">About us</a>
+              <a href="#why-us">Why choose us</a>
+              <a href="#partners">Our partners</a>
+              <a href="#contact">Careers</a>
+            </div>
+          </div>
+
+          <a href="#faq">Support</a>
+          <a href="#contact">Contact</a>
+          <a class="nav__cta nav__cta--mobile" href="#contact">Contact us</a>
+        </nav>
+
+        <a class="nav__cta" href="#contact">Contact us</a>
+
+        <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+
+      <!-- Hero copy -->
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Safeguarding<br />
+          Your <em>Valuables</em>
+        </h1>
+        <a class="hero__link" href="#services">
+          Get started with a small step
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <a class="hero__scroll" href="#services" aria-label="Scroll down">
+        <span class="hero__scroll-pill">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v9M4.5 8.5 8 12l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        Scroll Down
+      </a>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services section" id="services">
+      <h2 class="section-title">
+        Discover a range of<br />
+        <em>insurance</em> solutions
+      </h2>
+
+      <div class="services__panel">
+        <!-- Tab list -->
+        <div class="services__tabs" role="tablist" aria-label="Insurance services">
+          <button class="services__tab is-active" role="tab" aria-selected="true" data-service="health">
+            <svg class="services__tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C7 17 3.5 13.5 3.5 9.4A4.4 4.4 0 0 1 12 8a4.4 4.4 0 0 1 8.5 1.4c0 4.1-3.5 7.6-8.5 11.1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M7.5 12h2.4l1.1-2.5 1.8 4.6 1.4-2.8h2.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Health Insurance
+          </button>
+          <button class="services__tab" role="tab" aria-selected="false" data-service="life">
+            <svg class="services__tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5A8.5 8.5 0 0 1 20.5 12h-17A8.5 8.5 0 0 1 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 2.5v1M12 12v5.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            Life Insurance
+          </button>
+          <button class="services__tab" role="tab" aria-selected="false" data-service="car">
+            <svg class="services__tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 14l1.6-4.4A2 2 0 0 1 8 8.3h8a2 2 0 0 1 1.9 1.3L19.5 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><rect x="3" y="14" width="18" height="4.2" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="7" cy="19" r="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="19" r="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+            Car Insurance
+          </button>
+          <button class="services__tab" role="tab" aria-selected="false" data-service="bike">
+            <svg class="services__tab-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="16.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="18" cy="16.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6 16.5 9.4 10h4.6l4 6.5M13.6 10l-1.6-3H9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Bike Insurance
+          </button>
+          <button class="services__tab" role="tab" aria-selected="false" data-service="home">
+            <svg class="services__tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.8 10v9.5h12.4V10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 19.5v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            Home Insurance
+          </button>
+          <button class="services__tab" role="tab" aria-selected="false" data-service="business">
+            <svg class="services__tab-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8" width="17" height="11.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 8V6.5A1.5 1.5 0 0 1 10.5 5h3A1.5 1.5 0 0 1 15 6.5V8M3.5 12.5h17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            Business Insurance
+          </button>
+        </div>
+
+        <!-- Detail card -->
+        <div class="services__detail">
+          <span class="services__detail-label" id="serviceLabel">Health Insurance</span>
+          <span class="services__detail-art" id="serviceArt" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path d="M32 54C19 45 9 36 9 24.5A11.5 11.5 0 0 1 32 21a11.5 11.5 0 0 1 23 3.5C55 36 45 45 32 54z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M19 32h7l3-7 5 13 4-8h7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3 class="services__detail-title" id="serviceTitle">Ensuring Your<br />Health Coverage</h3>
+        </div>
+
+        <!-- Price card -->
+        <a class="services__price" href="#contact" id="servicePriceCard">
+          <span class="services__price-arrow">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="services__price-kicker">Starting at</span>
+          <span class="services__price-value" id="servicePrice">₹22</span>
+          <span class="services__price-unit" id="servicePriceUnit">per day</span>
+          <span class="services__price-note">No paperwork · Instant cover</span>
+        </a>
+      </div>
+
+      <!-- Feature strip -->
+      <div class="features">
+        <div class="feature">
+          <span class="feature__icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <div class="feature__body">
+            <h4>Peace of Mind Guaranteed</h4>
+            <p>Every policy is backed by real people and a claims process that puts your family first.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l2-5.5A2 2 0 0 1 6.9 6h10.2a2 2 0 0 1 1.9 1.5L21 13v5h-2.2a2.3 2.3 0 0 1-4.6 0H9.8a2.3 2.3 0 0 1-4.6 0H3v-5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 13h18" stroke="currentColor" stroke-width="1.6"/></svg>
+          </span>
+          <div class="feature__body">
+            <h4>Always Covered</h4>
+            <p>Health, car, bike, home or business — round-the-clock protection wherever life takes you.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M3 12h18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </span>
+          <div class="feature__body">
+            <h4>Financial Stability</h4>
+            <p>Transparent premiums and dependable payouts, so your money is always working for you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / WHY US ============ -->
+    <section class="about section" id="about">
+      <span class="logo logo--dark about__logo">
+        <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true">
+          <g fill="currentColor">
+            <ellipse cx="16" cy="5.5" rx="3.4" ry="5" />
+            <ellipse cx="16" cy="26.5" rx="3.4" ry="5" />
+            <ellipse cx="5.5" cy="16" rx="5" ry="3.4" />
+            <ellipse cx="26.5" cy="16" rx="5" ry="3.4" />
+            <ellipse cx="8.6" cy="8.6" rx="3.4" ry="5" transform="rotate(-45 8.6 8.6)" />
+            <ellipse cx="23.4" cy="8.6" rx="3.4" ry="5" transform="rotate(45 23.4 8.6)" />
+            <ellipse cx="8.6" cy="23.4" rx="3.4" ry="5" transform="rotate(45 8.6 23.4)" />
+            <ellipse cx="23.4" cy="23.4" rx="3.4" ry="5" transform="rotate(-45 23.4 23.4)" />
+          </g>
+        </svg>
+        insurance
+      </span>
+
+      <h2 class="section-title">
+        Securing Your Peace of Mind,<br />
+        <em>Today and Tomorrow.</em>
+      </h2>
+
+      <div class="about__grid" id="why-us">
+        <div class="about__left">
+          <h3 class="about__claim">Trusted by 2M+<br />families &amp; businesses</h3>
+
+          <div class="about__points">
+            <div class="about__point">
+              <span class="about__point-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h4>98.6% Claims Settled</h4>
+              <p>One of the highest settlement ratios in the industry — when it matters most, we pay. No runaround, no fine-print surprises.</p>
+            </div>
+            <div class="about__point">
+              <span class="about__point-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3 2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h4>Claims in 48 Hours</h4>
+              <p>Cashless approvals, minimal paperwork and 24/7 human support that stays with you until your claim is closed.</p>
+            </div>
+          </div>
+
+          <div class="about__stat">
+            <span class="about__stat-value">₹1,700Cr+</span>
+            <p>Paid out in claims for health, car, bike, home and business policies — protecting what families work a lifetime to build.</p>
+          </div>
+        </div>
+
+        <div class="about__right">
+          <figure class="about__img about__img--main">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1200&auto=format&fit=crop"
+                 alt="Three generations of a family walking together outdoors" loading="lazy" />
+          </figure>
+          <figure class="about__img about__img--side">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop"
+                 alt="An advisor shaking hands with a client" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+
+      <!-- Partners -->
+      <div class="partners" id="partners">
+        <p class="partners__label">Our partners that help us to protect you</p>
+        <div class="partners__marquee">
+          <div class="partners__track" id="partnersTrack">
+            <span class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7l3-7z" fill="currentColor"/></svg>Prudential</span>
+            <span class="partner partner--serif">STERLING</span>
+            <span class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" fill="currentColor"/><path d="M8 12h8M12 8v8" stroke="#fff" stroke-width="2"/></svg>UnitedHealthcare</span>
+            <span class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 3 6 4 6 9a6 6 0 0 1-12 0c0-5 4-6 6-9z" fill="currentColor"/></svg>Continental Insurance</span>
+            <span class="partner partner--serif">Credo-Classic</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq section" id="faq">
+      <div class="faq__grid">
+        <div class="faq__intro">
+          <h2 class="section-title section-title--left">
+            Frequently asked<br />
+            <em>questions</em>
+          </h2>
+          <p class="faq__intro-text">Everything you need to know before you get covered. Still unsure about something? Our advisors are a call away.</p>
+          <a class="faq__support" href="#contact">
+            Talk to an advisor
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="faq__list">
+          <div class="faq__item is-open">
+            <button class="faq__q" aria-expanded="true">
+              How do I buy a policy?
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner">
+              <p>Pick a service, tell us a few details about yourself, and get an instant quote. The whole thing takes under two minutes online — no paperwork, no branch visits, and your policy document lands in your inbox right away.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">
+              How fast are claims settled?
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner">
+              <p>Most cashless claims are approved within hours, and reimbursement claims are typically settled within 48 hours of document submission. You can track every step of your claim live from your phone.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">
+              Can I switch my existing policy to you?
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner">
+              <p>Yes. Porting your health, car or bike insurance is free and keeps your accumulated benefits like no-claim bonus and waiting-period credits. Start the switch at least 45 days before your current policy renews and we handle the rest.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">
+              What's covered — and what isn't?
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner">
+              <p>Every plan comes with a one-page summary that lists inclusions, exclusions and waiting periods in plain language before you pay. If something isn't covered, you'll know upfront — never at claim time.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">
+              Are there any hidden charges?
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner">
+              <p>None. The premium you see is the premium you pay — taxes included. No processing fees, no renewal surprises, and you can cancel within the free-look period for a full refund.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">
+              Can I manage everything from my phone?
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__a"><div class="faq__a-inner">
+              <p>Yes — buy, renew, download documents, add family members, raise and track claims, all from any device. And whenever you'd rather talk to a human, support is available 24/7.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / LEAD FORM ============ -->
+    <section class="contact section" id="contact">
+      <div class="contact__inner">
+        <div class="contact__info">
+          <h2 class="section-title section-title--light section-title--left">
+            Ready to protect<br />
+            what <em>matters most?</em>
+          </h2>
+          <p class="contact__text">Tell us a little about yourself and an advisor will call you back within 30 minutes with a personalised quote — no paperwork, no pressure.</p>
+
+          <ul class="contact__points">
+            <li>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Free expert guidance — zero spam, ever
+            </li>
+            <li>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Compare plans across top insurers
+            </li>
+            <li>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Support in your language, 24/7
+            </li>
+          </ul>
+
+          <div class="contact__channels">
+            <a href="tel:+1800555000">
+              <span class="contact__channel-icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h3l1.5 4-2 1.5a11 11 0 0 0 5 5L13 11.5l4 1.5v3a1.5 1.5 0 0 1-1.6 1.5C8.6 17 3 11.4 2.5 4.6A1.5 1.5 0 0 1 4 3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+              1-800-555-000
+            </a>
+            <a href="mailto:hello@insurance.co">
+              <span class="contact__channel-icon"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m3.5 6 6.5 5 6.5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              hello@insurance.co
+            </a>
+          </div>
+        </div>
+
+        <form class="lead-form" id="leadForm">
+          <h3 class="lead-form__title">Get your free quote</h3>
+          <p class="lead-form__sub">Takes under a minute. We'll only call about your quote.</p>
+
+          <div class="lead-form__field">
+            <label for="lfName">Full name</label>
+            <input id="lfName" name="name" type="text" required autocomplete="name" placeholder="e.g. Aarav Sharma" />
+          </div>
+
+          <div class="lead-form__row">
+            <div class="lead-form__field">
+              <label for="lfPhone">Phone</label>
+              <input id="lfPhone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9+\-\s()]{8,15}" placeholder="98765 43210" />
+            </div>
+            <div class="lead-form__field">
+              <label for="lfEmail">Email</label>
+              <input id="lfEmail" name="email" type="email" required autocomplete="email" placeholder="you@email.com" />
+            </div>
+          </div>
+
+          <div class="lead-form__field">
+            <label for="lfService">I'm interested in</label>
+            <select id="lfService" name="service" required>
+              <option value="" selected disabled>Choose an insurance</option>
+              <option>Health Insurance</option>
+              <option>Life Insurance</option>
+              <option>Car Insurance</option>
+              <option>Bike Insurance</option>
+              <option>Home Insurance</option>
+              <option>Business Insurance</option>
+              <option>Not sure yet — help me choose</option>
+            </select>
+          </div>
+
+          <label class="lead-form__consent">
+            <input type="checkbox" name="consent" required />
+            <span>I agree to be contacted about my quote by phone or email.</span>
+          </label>
+
+          <button class="lead-form__submit" type="submit">
+            Request my free quote
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <p class="lead-form__note">We respect your privacy — your details are never sold or shared.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="logo logo--dark">
+            <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true">
+              <g fill="currentColor">
+                <ellipse cx="16" cy="5.5" rx="3.4" ry="5" />
+                <ellipse cx="16" cy="26.5" rx="3.4" ry="5" />
+                <ellipse cx="5.5" cy="16" rx="5" ry="3.4" />
+                <ellipse cx="26.5" cy="16" rx="5" ry="3.4" />
+                <ellipse cx="8.6" cy="8.6" rx="3.4" ry="5" transform="rotate(-45 8.6 8.6)" />
+                <ellipse cx="23.4" cy="8.6" rx="3.4" ry="5" transform="rotate(45 23.4 8.6)" />
+                <ellipse cx="8.6" cy="23.4" rx="3.4" ry="5" transform="rotate(45 8.6 23.4)" />
+                <ellipse cx="23.4" cy="23.4" rx="3.4" ry="5" transform="rotate(-45 23.4 23.4)" />
+              </g>
+            </svg>
+            insurance
+          </span>
+          <p>Securing your peace of mind, today and tomorrow.</p>
+        </div>
+
+        <div class="footer__col">
+          <h5>Services</h5>
+          <a href="#services">Health Insurance</a>
+          <a href="#services">Life Insurance</a>
+          <a href="#services">Car Insurance</a>
+          <a href="#services">Bike Insurance</a>
+          <a href="#services">Home Insurance</a>
+          <a href="#services">Business Insurance</a>
+        </div>
+
+        <div class="footer__col">
+          <h5>Company</h5>
+          <a href="#about">About us</a>
+          <a href="#why-us">Why choose us</a>
+          <a href="#faq">Support</a>
+          <a href="#home">Careers</a>
+        </div>
+
+        <div class="footer__col">
+          <h5>Contact</h5>
+          <a href="mailto:hello@insurance.co">hello@insurance.co</a>
+          <a href="tel:+1800555000">1-800-555-000</a>
+          <span>Mon–Sat, 9am – 7pm</span>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Insurance. All rights reserved.</span>
+        <span>Privacy · Terms</span>
+      </div>
+    </footer>
+
+  </div><!-- /page-card -->
+
+  <script src="js/script.js"></script>
+</body>
+</html>
